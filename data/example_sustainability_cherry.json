@@ -1,0 +1,22 @@
+{
+  "report_title": "Sustainability Report - Ciliegia di Lari",
+  "values": {
+    "farm_name": "Azienda Agricola Esempio - Ciliegia di Lari",
+    "crop": "Cherry",
+    "year": "2026",
+    "municipality": "Casciana Terme Lari (PI), Tuscany, Italy",
+    "registered_area": "2.4",
+    "water_use": "1800",
+    "water_use_reduction": "30",
+    "nitrogen_use": "60",
+    "pesticide_treatments": "5",
+    "chemical_use_reduction": "40",
+    "co2_absorbed": "8.5",
+    "energy_use": "950",
+    "cover_crops": "Yes - inter-row grass mix",
+    "soil_organic_matter": "2.3",
+    "beneficial_releases": "Yes - predatory mites",
+    "certifications": ["PGI Ciliegia di Lari"],
+    "standards": ["Integrated Production (Tuscany)"]
+  }
+}

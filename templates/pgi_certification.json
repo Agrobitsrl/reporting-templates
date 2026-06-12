@@ -1,0 +1,68 @@
+{
+  "report_type": "PGI/DOP Certification Report",
+  "subtitle": "Compliance report generated with the OpenAgri / SmartCherry reporting templates (Agrobit S.r.l.)",
+  "footer": "Generated automatically from the geographical-indication specification. Fields in square brackets are filled from the input data.",
+  "sections": [
+    {
+      "title": "Designation identification",
+      "fields": [
+        {"key": "designation_name", "label": "Designation name"},
+        {"key": "category", "label": "Category", "placeholder": "DOP (DOCG or DOC for wine) or IGP (IGT for wine)"},
+        {"key": "year", "label": "Year"},
+        {"key": "supervisor", "label": "Supervisor"}
+      ]
+    },
+    {
+      "title": "Production Area",
+      "fields": [
+        {"key": "municipality", "label": "Municipality"},
+        {"key": "parcel_references", "label": "Parcel references"},
+        {"key": "registered_area", "label": "Registered area", "unit": "ha"}
+      ]
+    },
+    {
+      "title": "Specifications",
+      "fields": [
+        {"key": "authorised_varieties", "label": "Authorised varieties"},
+        {"key": "origin_planting_material", "label": "Origin of planting material"},
+        {"key": "planting_density", "label": "Planting density", "unit": "plants/ha"},
+        {"key": "training_system", "label": "Training system"},
+        {"key": "harvest_method", "label": "Harvest method"},
+        {"key": "harvest_period", "label": "Harvest period"},
+        {"key": "plant_protection_plan", "label": "Plant protection plan"},
+        {"key": "fertilisation_plan", "label": "Fertilisation plan"}
+      ]
+    },
+    {
+      "title": "Production yield",
+      "fields": [
+        {"key": "total_production", "label": "Total production", "unit": "t"},
+        {"key": "production_per_hectare", "label": "Production per hectare", "unit": "t/ha"},
+        {"key": "total_production_value", "label": "Total production value", "unit": "EUR"}
+      ]
+    },
+    {
+      "title": "Quality parameters (product-specific)",
+      "product_specific": true,
+      "variants": {
+        "fruit": [
+          {"key": "brix", "label": "Brix", "unit": "degrees Brix"},
+          {"key": "size_grading", "label": "Size grading"},
+          {"key": "colour_classification", "label": "Colour classification"}
+        ],
+        "olive_oil": [
+          {"key": "free_acidity", "label": "Free acidity", "unit": "% oleic acid"},
+          {"key": "colour_classification", "label": "Colour classification"}
+        ],
+        "wine": [
+          {"key": "alcohol_by_volume", "label": "Alcoholic % by volume", "unit": "% vol"},
+          {"key": "colour_classification", "label": "Colour classification"}
+        ],
+        "default": [
+          {"key": "size_grading", "label": "Size grading"},
+          {"key": "colour_classification", "label": "Colour classification"}
+        ]
+      }
+    }
+  ]
+}

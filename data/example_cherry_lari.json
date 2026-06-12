@@ -1,0 +1,27 @@
+{
+  "report_title": "PGI Certification Report - Ciliegia di Lari",
+  "product_type": "fruit",
+  "values": {
+    "designation_name": "Ciliegia di Lari",
+    "category": "IGP",
+    "year": "2026",
+    "supervisor": "Mario Rossi",
+    "municipality": "Casciana Terme Lari (PI), Tuscany, Italy",
+    "parcel_references": "Foglio 12, particelle 45, 46, 51",
+    "registered_area": "2.4",
+    "authorised_varieties": ["Del Monte", "Crognola", "Marchiana", "Maggiola"],
+    "origin_planting_material": "Certified nursery material (CAC)",
+    "planting_density": "400",
+    "training_system": "Vase / open vase",
+    "harvest_method": "Manual, selective by ripeness",
+    "harvest_period": "End of May to mid June",
+    "plant_protection_plan": "iAgro PDM-guided, reduced pesticide use",
+    "fertilisation_plan": "Soil analysis based; foliar nitrogen as needed",
+    "total_production": "12.0",
+    "production_per_hectare": "5.0",
+    "total_production_value": "48000",
+    "brix": "16.5",
+    "size_grading": "24-26 mm (Extra)",
+    "colour_classification": "Dark red (mahogany)"
+  }
+}

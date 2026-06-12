@@ -1,0 +1,49 @@
+{
+  "report_type": "Sustainability Metrics Report",
+  "subtitle": "Sustainability report generated with the OpenAgri / SmartCherry reporting templates (Agrobit S.r.l.)",
+  "footer": "Metrics derived from iAgro / OpenAgri data. Reductions are computed against the farm or regional baseline.",
+  "sections": [
+    {
+      "title": "Identification",
+      "fields": [
+        {"key": "farm_name", "label": "Farm / designation name"},
+        {"key": "crop", "label": "Crop"},
+        {"key": "year", "label": "Year"},
+        {"key": "municipality", "label": "Municipality"},
+        {"key": "registered_area", "label": "Registered area", "unit": "ha"}
+      ]
+    },
+    {
+      "title": "Input use and resource efficiency",
+      "fields": [
+        {"key": "water_use", "label": "Water use", "unit": "m3/ha"},
+        {"key": "water_use_reduction", "label": "Water-use reduction vs baseline", "unit": "%"},
+        {"key": "nitrogen_use", "label": "Nitrogen use", "unit": "kg N/ha"},
+        {"key": "pesticide_treatments", "label": "Pesticide treatments", "unit": "number/season"},
+        {"key": "chemical_use_reduction", "label": "Chemical-use reduction vs baseline", "unit": "%"}
+      ]
+    },
+    {
+      "title": "Carbon and energy",
+      "fields": [
+        {"key": "co2_absorbed", "label": "CO2 absorbed by the crop (estimated)", "unit": "t CO2/ha"},
+        {"key": "energy_use", "label": "Energy use", "unit": "kWh/ha"}
+      ]
+    },
+    {
+      "title": "Biodiversity and soil",
+      "fields": [
+        {"key": "cover_crops", "label": "Cover crops"},
+        {"key": "soil_organic_matter", "label": "Soil organic matter", "unit": "%"},
+        {"key": "beneficial_releases", "label": "Beneficial-insect releases"}
+      ]
+    },
+    {
+      "title": "Certifications and standards",
+      "fields": [
+        {"key": "certifications", "label": "Certifications held"},
+        {"key": "standards", "label": "Standards / schemes"}
+      ]
+    }
+  ]
+}
